@@ -1,95 +1,46 @@
-# SISITAR_ST — اصل برهان
+# SISITAR_ST
 
-<div align="center">
+### اصل برهان
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=360&text=SISITAR_ST&fontSize=85&fontColor=FACC15&fontAlignY=43&color=0:000000,20:080808,40:211C00,60:080808,80:171300,100:000000&stroke=FACC15&strokeWidth=1&animation=twinkling"/>
+\<div align="center">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:090909,75:171300,100:000000&height=220&section=header&text=SISITAR_ST&fontSize=68&fontColor=E6C65A&fontAlignY=42&animation=fadeIn&fontFamily=Georgia](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,45:090909,75:171300,100:000000\&height=220\&section=header\&text=SISITAR_ST\&fontSize=68\&fontColor=E6C65A\&fontAlignY=42\&animation=fadeIn\&fontFamily=Georgia)" />
 
-<br/>
+&#x20; \<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=FACC15&center=true&vCenter=true&width=700&height=50&lines=I+DON'T+FOLLOW+THE+CODE.+I+UNDERSTAND+IT.;THINK+IN+LOGIC.+CREATE+WITH+PURPOSE.;THE+PROCESS+NEVER+ENDS."/>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1100&color=C9AE55&center=true&vCenter=true&width=600&lines=THINK+DEEPER.+BUILD+BETTER.;LOGIC+OVER+MEMORIZATION.;EVERY+LINE+HAS+A+PURPOSE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&duration=3500\&pause=1100\&color=C9AE55\&center=true\&vCenter=true\&width=600\&lines=THINK+DEEPER.+BUILD+BETTER.;LOGIC+OVER+MEMORIZATION.;EVERY+LINE+HAS+A+PURPOSE)." />
 
-<br/><br/>
+\<br/>\<br/>
 
-**ORIGINAL THINKER &nbsp; / &nbsp; DEVELOPER &nbsp; / &nbsp; PROBLEM SOLVER**
+\<sub>INDEPENDENT MIND · CONTINUOUS LEARNING · LOGIC DRIVEN\</sub>
 
-<br/>
+\</div>
 
-<sub>WELCOME TO MY DIGITAL SPACE</sub>
+\<br/>
 
-<br/><br/>
+## 01 — THE MINDSET
 
-<a href="https://github.com/YOUR_USERNAME">GITHUB</a>
-&nbsp;&nbsp; ◈ &nbsp;&nbsp;
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">PROJECTS</a>
+I believe great things are built through patience, curiosity, and discipline.
 
-</div>
+I don't want to simply write code.
+I want to understand the logic behind every decision,
+solve problems, and turn ideas into something meaningful.
 
----
+\<br/>
 
-<div align="center">
+## 03 — THE PHILOSOPHY
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=4000&pause=2000&color=FACC15&center=true&vCenter=true&width=600&height=45&lines=01+%2F+THE+IDENTITY"/>
+> "Life is like a function: input, process, output."
 
-</div>
+\<br/>
 
-### اصل برهان — SISITAR_ST
+\<div align="center">   \<img width="55%" src="[https://capsule-render.vercel.app/api?type=transparent&height=90&text=NO%20EXCUSES.%20ONLY%20PROGRESS.&fontSize=19&fontColor=C9AE55&fontAlignY=50&animation=fadeIn](https://capsule-render.vercel.app/api?type=transparent\&height=90\&text=NO%20EXCUSES.%20ONLY%20PROGRESS.\&fontSize=19\&fontColor=C9AE55\&fontAlignY=50\&animation=fadeIn)" />
 
-I am a developer driven by curiosity, logic and the desire to understand how things work.
+&#x20; \<br/>
 
-For me, programming is not about memorizing instructions. It's about understanding the problem, finding the logic and creating something meaningful.
+\<sub>CRAFTED WITH LOGIC & PURPOSE\</sub>
 
-I believe every great project begins with a simple idea — and every great developer begins with the willingness to learn.
+\<br/>\<br/>
 
-<br/>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat&color=8B763B&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&style=flat\&color=8B763B\&label=PROFILE+VIEWS)" />
+\</div>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=4000&pause=2000&color=FACC15&center=true&vCenter=true&width=600&height=45&lines=03+%2F+THE+MINDSET"/>
-
-<br/><br/>
-
-**THINK DIFFERENTLY.**
-
-<sub>Don't just accept how something works. Understand why it works.</sub>
-
-<br/><br/>
-
-**BUILD WITH PURPOSE.**
-
-<sub>Every project is an opportunity to turn an idea into reality.</sub>
-
-<br/><br/>
-
-**NEVER STOP IMPROVING.**
-
-<sub>Progress is not a destination. It's a continuous process.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=170&text=NO%20EXCUSES.%20ONLY%20PROGRESS.&fontSize=30&fontColor=FACC15&color=0:000000,40:242000,70:080808,100:000000&stroke=FACC15&strokeWidth=1&animation=twinkling"/>
-
-<br/>
-
-### LIFE IS LIKE A FUNCTION
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=1000&color=FACC15&center=true&vCenter=true&width=600&height=50&lines=INPUT+%E2%86%92+PROCESS+%E2%86%92+OUTPUT"/>
-
-<br/>
-
-<sub>— SISITAR_ST</sub>
-
-<br/><br/>
-
-**THINK. CREATE. EVOLVE.**
-
-<br/>
-
-<sub>© 2026 SISITAR_ST — BUILT WITH LOGIC.</sub>
-
-</div>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:171300,100:000000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:171300,100:000000\&height=100\&section=footer)" />
