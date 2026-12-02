@@ -1,36 +1,35 @@
- <div align="center">
+```html
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:17130A,100:B58A16&height=240&section=header&text=%D8%A7%D8%B5%D9%84%20%D8%A8%D8%B1%D9%87%D8%A7%D9%86&fontSize=72&fontColor=F5C518&fontAlignY=43&animation=fadeIn&desc=SISITAR_ST%20%20%E2%80%A2%20%20INDEPENDENT%20MIND&descSize=15&descColor=FFFFFF&descAlignY=65"/>
+<!-- GOLDEN SMOKE HEADER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,40:17100A,75:6D4B0B,100:D6A900&height=280&section=header&text=%D8%A7%D8%B5%D9%84%20%D8%A8%D8%B1%D9%87%D8%A7%D9%86&fontSize=76&fontColor=F5C518&fontAlignY=42&animation=fadeIn&desc=SISITAR_ST%20%2F%2F%20THE%20MIND%20BEHIND%20THE%20CODE&descSize=17&descColor=FFFFFF&descAlignY=64"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2200&pause=700&color=E5B72F&center=true&vCenter=true&width=650&lines=THINK+WITH+LOGIC.;CREATE+WITH+PURPOSE.;BUILD+WITHOUT+LIMITS.;THE+MIND+BEHIND+THE+CODE."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=D6A900&center=true&vCenter=true&width=700&lines=THINK+BEYOND+LIMITS;CREATE+WITHOUT+BOUNDARIES;LOGIC+IS+MY+LANGUAGE;DREAM.+DESIGN.+DEVELOP."/>
 
 <br/>
 
-<sub>✦ &nbsp; IN THE NAME OF GOD &nbsp; ✦</sub>
+<sub>✦ IN THE NAME OF GOD ✦</sub>
 
 <br/><br/>
-
-**01 — THE INTRODUCTION**
 
 # اصل برهان
 
 **SISITAR_ST**
 
-An independent mind driven by logic, creativity and ambition.
-
-I don't just write code. I explore ideas, understand systems and build possibilities.
+*Independent Mind · Endless Possibilities*
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=900&color=C9A227&center=true&vCenter=true&width=600&lines=LOGIC+IS+MY+LANGUAGE;CREATIVITY+IS+MY+VISION;PROGRESS+IS+MY+STANDARD."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2200&pause=700&color=F5C518&center=true&vCenter=true&width=650&lines=PASSIONATE+ABOUT+PROGRAMMING;DRIVEN+BY+LOGIC;INSPIRED+BY+CREATIVITY;ALWAYS+BUILDING."/>
 
 <br/>
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-**02 — PERSONAL PHILOSOPHY**
+### ◈ MY PHILOSOPHY
 
 ```cpp
 // IN THE NAME OF GOD
@@ -39,53 +38,43 @@ I don't just write code. I explore ideas, understand systems and build possibili
 #include <iostream>
 using namespace std;
 
-class Life {
+class Developer {
 public:
-    string input = "Dream";
-    string process = "Discipline";
-    string output = "Achievement";
+    string name = "اصل برهان";
+    string brand = "SISITAR_ST";
 
-    void execute() {
-        cout << input << " -> ";
-        cout << process << " -> ";
-        cout << output;
+    void philosophy() {
+        cout << "Life is like a function:";
+        cout << " Input, Process, Output.";
     }
 };
-
-// Life is like a function:
-// Input, Process, Output.
 ```
 
-<sub>AN ORIGINAL PHILOSOPHY BY SISITAR_ST</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2300&pause=800&color=D6A900&center=true&vCenter=true&width=700&lines=INPUT+%E2%86%92+PROCESS+%E2%86%92+OUTPUT;EVERY+LINE+HAS+A+PURPOSE;THINK+DEEPER.+BUILD+BETTER."/>
 
 <br/>
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-**03 — THE MINDSET**
+### ◈ THE MINDSET
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2000&pause=700&color=F5C518&center=true&vCenter=true&width=600&lines=DISCIPLINE.;LOGIC.;CREATIVITY.;AMBITION.;CONSISTENCY."/>
-
-<br/>
-
-**NO EXCUSES. ONLY PROGRESS.**
+**DISCIPLINE · LOGIC · CREATIVITY · AMBITION**
 
 <br/>
 
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2000&pause=700&color=F5C518&center=true&vCenter=true&width=600&lines=NO+EXCUSES.;ONLY+PROGRESS.;NEVER+STOP+CREATING."/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sisitar-ST&style=flat-square&color=C9A227&label=VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=Sisitar-ST&style=for-the-badge&color=D6A900&label=PROFILE+VISITORS"/>
 
 <br/><br/>
 
-<sub>BUILT WITH LOGIC</sub>
+**SISITAR_ST**
 
-# SISITAR_ST
+<sub>BUILT WITH LOGIC · DRIVEN BY AMBITION</sub>
 
-<sub>DRIVEN BY AMBITION · DEFINED BY ACTION</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B58A16,50:17130A,100:000000&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,40:17100A,100:D6A900&height=150&section=footer"/>
 
 </div>
+```
