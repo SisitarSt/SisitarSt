@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,45:151515,100:F5C518&height=220&section=header&text=SISITAR_ST&fontSize=75&fontColor=F5C518&fontAlignY=43&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,45:151515,100:F5C518&height=220&section=header&text=SISITAR_ST / اصل برهان &fontSize=75&fontColor=F5C518&fontAlignY=43&animation=twinkling"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2200&pause=700&color=F5C518&center=true&vCenter=true&width=650&lines=THINK+BEYOND+LIMITS;CREATE+WITHOUT+BOUNDARIES;LOGIC+IS+MY+LANGUAGE;DREAM.+DESIGN.+DEVELOP."/>
 
@@ -19,13 +19,27 @@ I believe in logic, creativity and continuous learning.
 Turning ideas into reality, one line at a time.
 
 ```cpp
+// IN THE NAME OF GOD
 // BY SISITAR_ST
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+// Original philosophy by SISITAR_ST:
+// "Life is like a function: Input, Process, Output."
 
 class Developer {
 public:
+    string name = "SISITAR_ST";
     string mindset = "LOGIC";
     string ambition = "INFINITE";
     string mission = "CREATE";
+
+    void philosophy() {
+        cout << "Life is like a function:";
+        cout << " Input, Process, Output.";
+    }
 };
 ```
 
