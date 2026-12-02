@@ -8,7 +8,7 @@
 
 **IN THE NAME OF GOD**
 
-*Independent Mind · Endless Possibilities*
+*Independent Mind · Endless Possibilities*l
 
 ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
 
