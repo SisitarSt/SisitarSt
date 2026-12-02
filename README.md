@@ -2,178 +2,94 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=320&text=SISITAR_ST&fontSize=82&fontColor=FACC15&fontAlignY=43&color=0:000000,20:101010,45:292000,65:111111,100:000000&stroke=FACC15&strokeWidth=1&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2200&pause=800&color=FACC15&center=true&vCenter=true&width=700&lines=THINK+BEYOND+THE+CODE.;DESIGN+THE+LOGIC.;BUILD+SOMETHING+MEANINGFUL.;NEVER+STOP+EVOLVING."/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=360&text=SISITAR_ST&fontSize=85&fontColor=FACC15&fontAlignY=43&color=0:000000,20:080808,40:211C00,60:080808,80:171300,100:000000&stroke=FACC15&strokeWidth=1&animation=twinkling"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/IDENTITY-SISITAR_ST-FACC15?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/MINDSET-LOGIC_FIRST-FACC15?style=for-the-badge&labelColor=080808"/>
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=FACC15&label=VISITORS"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=FACC15&center=true&vCenter=true&width=700&height=50&lines=I+DON'T+FOLLOW+THE+CODE.+I+UNDERSTAND+IT.;THINK+IN+LOGIC.+CREATE+WITH+PURPOSE.;THE+PROCESS+NEVER+ENDS."/>
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-111111?style=for-the-badge&logo=github&logoColor=FACC15"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=FACC15&section=header"/>
-
-# [ 01 ] — ABOUT THE DEVELOPER
-
-</div>
-
-<table>
-<tr>
-<td width="62%" valign="middle">
-
-### THE MIND BEHIND THE CODE
-
-**SISITAR_ST** is a personal identity built around logic, creativity and continuous development.
-
-I focus on understanding how things work, solving problems and transforming ideas into functional software.
-
-I don't believe in simply memorizing code. I believe in understanding the logic behind every instruction.
+**ORIGINAL THINKER &nbsp; / &nbsp; DEVELOPER &nbsp; / &nbsp; PROBLEM SOLVER**
 
 <br/>
 
-**CORE MINDSET**
+<sub>WELCOME TO MY DIGITAL SPACE</sub>
 
-- Analytical thinking
-- Creative problem solving
-- Continuous improvement
-- Building meaningful projects
+<br/><br/>
 
-</td>
-<td width="38%" align="center" valign="middle">
+<a href="https://github.com/YOUR_USERNAME">GITHUB</a>
+&nbsp;&nbsp; ◈ &nbsp;&nbsp;
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">PROJECTS</a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=220&text=%3C%2F%3E&fontSize=90&fontColor=FACC15&color=080808&stroke=FACC15&strokeWidth=2"/>
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=4000&pause=2000&color=FACC15&center=true&vCenter=true&width=600&height=45&lines=01+%2F+THE+IDENTITY"/>
+
+</div>
+
+### اصل برهان — SISITAR_ST
+
+I am a developer driven by curiosity, logic and the desire to understand how things work.
+
+For me, programming is not about memorizing instructions. It's about understanding the problem, finding the logic and creating something meaningful.
+
+I believe every great project begins with a simple idea — and every great developer begins with the willingness to learn.
 
 <br/>
 
-**SISITAR_ST**
-
-<sub>INDEPENDENT DEVELOPER</sub>
-
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY_LEARNING-FACC15?style=flat-square&labelColor=101010"/>
-
-</td>
-</tr>
-</table>
-
----
-
 <div align="center">
 
-# [ 02 ] — DEVELOPMENT PHILOSOPHY
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=4000&pause=2000&color=FACC15&center=true&vCenter=true&width=600&height=45&lines=03+%2F+THE+MINDSET"/>
+
+<br/><br/>
+
+**THINK DIFFERENTLY.**
+
+<sub>Don't just accept how something works. Understand why it works.</sub>
+
+<br/><br/>
+
+**BUILD WITH PURPOSE.**
+
+<sub>Every project is an opportunity to turn an idea into reality.</sub>
+
+<br/><br/>
+
+**NEVER STOP IMPROVING.**
+
+<sub>Progress is not a destination. It's a continuous process.</sub>
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 01
-
-**THINK**
-
-<sub>Understand the problem.</sub>
-
-</td>
-<td align="center" width="25%">
-
-### 02
-
-**PLAN**
-
-<sub>Design the solution.</sub>
-
-</td>
-<td align="center" width="25%">
-
-### 03
-
-**BUILD**
-
-<sub>Turn logic into code.</sub>
-
-</td>
-<td align="center" width="25%">
-
-### 04
-
-**IMPROVE**
-
-<sub>Make it better.</sub>
-
-</td>
-</tr>
-</table>
-
 ---
 
 <div align="center">
 
-# [ 03 ] — CURRENT DIRECTION
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### DEVELOPMENT
-
-<img src="https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-111111?style=for-the-badge&logoColor=FACC15"/>
-
-<img src="https://img.shields.io/badge/LOGICAL_THINKING-111111?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/PROBLEM_SOLVING-111111?style=for-the-badge"/>
-
-</td>
-<td width="50%" valign="top">
-
-### PRINCIPLES
-
-<img src="https://img.shields.io/badge/LOGIC_OVER_MEMORY-111111?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/QUALITY_OVER_QUANTITY-111111?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/NEVER_STOP_LEARNING-111111?style=for-the-badge"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# [ 04 ] — THE SIGNATURE
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:050505,25:151200,50:302900,75:151200,100:050505&text=NO%20EXCUSES.%20ONLY%20PROGRESS.&fontSize=30&fontColor=FACC15&fontAlignY=45&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=170&text=NO%20EXCUSES.%20ONLY%20PROGRESS.&fontSize=30&fontColor=FACC15&color=0:000000,40:242000,70:080808,100:000000&stroke=FACC15&strokeWidth=1&animation=twinkling"/>
 
 <br/>
 
 ### LIFE IS LIKE A FUNCTION
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=FACC15&center=true&vCenter=true&width=550&lines=INPUT+%E2%86%92+PROCESS+%E2%86%92+OUTPUT"/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=1000&color=FACC15&center=true&vCenter=true&width=600&height=50&lines=INPUT+%E2%86%92+PROCESS+%E2%86%92+OUTPUT"/>
+
+<br/>
 
 <sub>— SISITAR_ST</sub>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:000000,40:171400,75:4A3C00,100:FACC15&section=footer"/>
+**THINK. CREATE. EVOLVE.**
 
-**SISITAR_ST** — BUILT WITH LOGIC. POWERED BY CURIOSITY.
+<br/>
 
-<sub>© 2026 SISITAR_ST. ALL RIGHTS RESERVED.</sub>
+<sub>© 2026 SISITAR_ST — BUILT WITH LOGIC.</sub>
 
 </div>
