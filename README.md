@@ -1,4 +1,4 @@
-# ⚡ SISITAR_ST
+#  SISITAR_ST
 
 <div align="center">
 
