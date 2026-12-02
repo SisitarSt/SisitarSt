@@ -1,44 +1,126 @@
-# SISITAR_ST
+ <!-- SISITAR_ST | OBSIDIAN PROFILE -->
 
-### Software Developer | Programmer
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:252525&height=220&section=header&text=SISITAR_ST&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPER&descSize=15&descColor=999999&descAlignY=60"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&lines=THINK.+DESIGN.+DEVELOP.;TURNING+IDEAS+INTO+CODE.;WELCOME+TO+MY+WORLD."/>
+
+<br/><br/>
+
+`DEVELOPMENT` &nbsp; / &nbsp; `LOGIC` &nbsp; / &nbsp; `INNOVATION`
+
+</div>
 
 ---
+
+<div align="center">
 
 ## ABOUT ME
 
-Hello! I'm SISITAR_ST.
+**Building ideas through logic and technology.**
 
-I'm interested in programming, software development and logical problem solving.
+</div>
 
-- Currently learning C++
-- Building programming projects
-- Exploring software development
-- Improving my coding skills every day
+I'm a developer interested in software engineering, programming and creating digital experiences.
 
----
-
-## SKILLS & TECHNOLOGIES
-
-![C++](https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
+- Currently focused on C++.
+- Exploring software development.
+- Interested in UI/UX and technology.
+- Learning through practical projects.
 
 ---
 
-## PROJECTS
+## 01 — TECHNOLOGIES
 
-| Project | Technology |
-|:---|:---|
-| Banking System | C++ |
-| ST_BOT | C++ |
-| XX.O.N | C# |
-| Personal Portfolio | HTML / CSS |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PRIMARY%20LANGUAGE-C%2B%2B-FFFFFF?style=flat-square&labelColor=111111&color=333333"/>
+
+</div>
 
 ---
 
-## GITHUB STATISTICS
+## 02 — SELECTED WORKS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SisitarSt&show_icons
+<div align="center">
+
+### BANKING SYSTEM
+
+Account management / Transactions / C++
+
+`C++` · `CONSOLE APPLICATION`
+
+---
+
+### ST_BOT
+
+Telegram bot development
+
+`C++` · `TELEGRAM API`
+
+---
+
+### XX.O.N
+
+Desktop software interface
+
+`C#` · `WINDOWS FORMS`
+
+</div>
+
+---
+
+## 03 — GITHUB OVERVIEW
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SisitarSt&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=AAAAAA&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SisitarSt&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA"/>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=SisitarSt&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777"/>
+
+</div>
+
+---
+
+## 04 — CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SisitarSt&bg_color=000000&color=FFFFFF&line=777777&point=FFFFFF&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## THE PHILOSOPHY
+
+### LIFE IS LIKE A FUNCTION.
+
+`INPUT` → `PROCESS` → `OUTPUT`
+
+<br/>
+
+**NO EXCUSES. ONLY PROGRESS.**
+
+<br/>
+
+<sub>IN THE NAME OF GOD</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:252525,100:000000&height=110&section=footer"/>
+
+**SISITAR_ST © 2026**
+
+</div>
