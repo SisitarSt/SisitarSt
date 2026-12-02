@@ -30,7 +30,7 @@ Turning ideas into reality, one line at a time.
 #include <string>
 using namespace std;
 
-// Original philosophy by Asl Borhan:
+// Original philosophy by SISITAR_ST:
 // "Life is like a function: Input, Process, Output."
 
 class Developer {
@@ -48,7 +48,9 @@ public:
 };
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=900&color=F5C518&center=true&vCenter=true&width=650&lines=EVERY+LINE+HAS+A+PURPOSE;THINK+DEEPER.+BUILD+BETTER.;NEVER+STOP+EVOLVING."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=900&color=F5C518&center=true&vCenter=true&width=700&lines=LIFE+IS+LIKE+A+FUNCTION;INPUT.+PROCESS.+OUTPUT.;SAID+BY+SISITAR_ST;EVERY+LINE+HAS+A+PURPOSE;THINK+DEEPER.+BUILD+BETTER."/>
+
+<br/>
 
 ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
 
