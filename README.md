@@ -1,81 +1,68 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100\:F5C518&height=220&section=header&text=SISITAR_ST&fontSize=65&fontColor=F5C518&fontAlignY=42&animation=fadeIn&desc=LOGIC%20%2F%20CODE%20%2F%20CREATE&descAlignY=62&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:171717,100\:F5C518\&height=220\&section=header\&text=SISITAR_ST\&fontSize=65\&fontColor=F5C518\&fontAlignY=42\&animation=fadeIn\&desc=LOGIC%20%2F%20CODE%20%2F%20CREATE\&descAlignY=62\&descSize=15)" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:000000,50:171717,100:F5C518&text=SISITAR_ST&fontColor=F5C518&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=F5C518&strokeWidth=1" />
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1000&color=F5C518&center=true&vCenter=true&width=600&lines=INDEPENDENT+MIND.;LOGIC+IS+MY+LANGUAGE.;CODE.+BUILD.+REPEAT.;LIFE+IS+LIKE+A+FUNCTION." />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=F5C518&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+DIGITAL+WORLD;I+BUILD+WITH+LOGIC;THINK+DEEPER.+CODE+SMARTER.;LIFE+IS+LIKE+A+FUNCTION](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=F5C518\&center=true\&vCenter=true\&width=600\&lines=WELCOME+TO+MY+DIGITAL+WORLD;I+BUILD+WITH+LOGIC;THINK+DEEPER.+CODE+SMARTER.;LIFE+IS+LIKE+A+FUNCTION)." />
+<br/>
 
-\<br/>\<br/>
+**IN THE NAME OF GOD**
 
-**`IN THE NAME OF GOD`**
+*Think logically. Build independently.*
 
-*Independent Mind. Endless Possibilities.*
-
-\<br/>
-
-\<img src="[https://img.shields.io/badge/FOCUS-PROGRAMMING-F5C518?style=flat-square&labelColor=090909](https://img.shields.io/badge/FOCUS-PROGRAMMING-F5C518?style=flat-square\&labelColor=090909)" /> \<img src="[https://img.shields.io/badge/MINDSET-LOGIC-](https://img.shields.io/badge/MINDSET-LOGIC-) F5C518?style=flat-square&labelColor=090909" /> \<img src="[https://img.shields.io/badge/STATUS-LEARNING-](https://img.shields.io/badge/STATUS-LEARNING-) F5C518?style=flat-square&labelColor=090909" />
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### ◈ THE DEVELOPER
+### ⚡ ABOUT ME
 
-\</div>
+</div>
 
 ```cpp
-// IN THE NAME OF GOD
-// BY SISITAR_ST
+#include <iostream>
+using namespace std;
 
-class Developer {
-public:
-    string name = "SISITAR_ST";
-    string identity = "ORIGINAL BORHAN";
+int main() {
+    string developer = "SISITAR_ST";
     string mindset = "LOGIC OVER MEMORIZATION";
-    string passion = "Programming";
+    string goal = "MASTER PROGRAMMING";
 
-    void philosophy() {
-        cout << "Life is like a function:";
-        cout << " Input, Process, Output.";
-    }
-};
+    cout << "Never stop learning.";
+
+    return 0;
+}
 ```
 
-\<div align="center">
+<div align="center">
 
-### ◈ TECHNOLOGY & DEVELOPMENT
+### ⬡ TECHNOLOGIES
 
-\<img src="[https://skillicons.dev/icons?i=cpp,python,cs,git,github,vscode,visualstudio,windows&theme=dark](https://skillicons.dev/icons?i=cpp,python,cs,git,github,vscode,visualstudio,windows\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=cpp,python,cs,git,github,vscode&theme=dark" />
 
-\<br/>\<br/>
+<br/><br/>
 
-### ◈ GITHUB ANALYTICS
+### ⬡ GITHUB STATISTICS
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Sisitar-ST&show_icons=true&hide_border=true&bg_color=090909&title_color=F5C518&icon_color=F5C518&text_color=FFFFFF&ring_color=F5C518](https://github-readme-stats.vercel.app/api?username=Sisitar-ST\&show_icons=true\&hide_border=true\&bg_color=090909\&title_color=F5C518\&icon_color=F5C518\&text_color=FFFFFF\&ring_color=F5C518)" width="49%" /> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sisitar-ST&layout=compact&hide_border=true&bg_color=090909&title_color=F5C518&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Sisitar-ST\&layout=compact\&hide_border=true\&bg_color=090909\&title_color=F5C518\&text_color=FFFFFF)" width="42%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Sisitar-ST&show_icons=true&hide_border=true&bg_color=000000&title_color=F5C518&icon_color=F5C518&text_color=FFFFFF" width="95%" />
 
-\<br/>\<br/>
+<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=Sisitar-ST&theme=dark&hide_border=true&background=090909&ring=F5C518&fire=F5C518&currStreakLabel=F5C518](https://streak-stats.demolab.com?user=Sisitar-ST\&theme=dark\&hide_border=true\&background=090909\&ring=F5C518\&fire=F5C518\&currStreakLabel=F5C518)" width="75%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sisitar-ST&hide_border=true&background=000000&ring=F5C518&fire=F5C518&currStreakLabel=F5C518&sideLabels=F5C518&dates=AAAAAA" width="95%" />
 
-\<br/>\<br/>
+<br/><br/>
 
-### ◈ CONTRIBUTION ACTIVITY
+### ⬡ CONTRIBUTION GRAPH
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sisitar-ST&bg_color=090909&color=F5C518&line=F5C518&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sisitar-ST\&bg_color=090909\&color=F5C518\&line=F5C518\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sisitar-ST&bg_color=000000&color=F5C518&line=F5C518&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
-\<br/>
-
-### ◈ MY PRINCIPLE
+<br/>
 
 **NO EXCUSES. ONLY PROGRESS.**
 
-\<br/>
+<sub>© SISITAR_ST · ALL RIGHTS RESERVED</sub>
 
-\<sub>DESIGNED BY SISITAR_ST · BUILT WITH LOGIC\</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:F5C518&height=100&section=footer" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100\:F5C518&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:171717,100\:F5C518\&height=110\&section=footer)" width="100%" />
-
-\</div>
+</div>
