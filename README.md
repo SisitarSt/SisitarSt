@@ -1,168 +1,84 @@
-![SISITAR_ST Header](https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,50:111111,100:292929&text=SISITAR_ST&fontColor=FFFFFF&fontSize=65&fontAlignY=45&stroke=FFFFFF&strokeWidth=1&desc=LOGIC%20%2F%20CODE%20%2F%20CREATION&descSize=15&descAlignY=65&animation=fadeIn)
+# ⚡ SISITAR_ST
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=AAAAAA&center=true&vCenter=true&width=600&lines=THINK+IN+LOGIC.;BUILD+WITH+PRECISION.;TURN+IDEAS+INTO+CODE." alt="Typing SVG" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IDENTITY-SISITAR__ST-black?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/FOCUS-PROGRAMMING-black?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/MINDSET-LOGIC-black?style=for-the-badge&logo=codeforces&logoColor=white" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,50:171717,100:FACC15&text=SISITAR_ST&fontColor=FACC15&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=FACC15&strokeWidth=1" width="100%"/>
+
+### `C++ DEVELOPER` • `PROBLEM SOLVER` • `TECH ENTHUSIAST`
+
+**Building logic. Creating solutions. Improving every day.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FACC15)](https://github.com/)
+[![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=FACC15)](https://isocpp.org/)
+[![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FACC15)](https://code.visualstudio.com/)
+
+</div>
 
 ---
 
-## `01` — ABOUT
+## `01` — ABOUT ME
 
 ```cpp
-// IN THE NAME OF GOD
-// BY SISITAR_ST
-
 class Developer {
 public:
     string name = "SISITAR_ST";
+    string role = "C++ Developer";
     string mindset = "Logic over memorization";
-    string primary_language = "C++";
-    string goal = "Become a professional programmer";
+    string focus = "Software Development";
 
-    void introduce() {
-        cout << "Learning. Building. Improving.";
+    void start() {
+        while (true) {
+            learn();
+            build();
+            improve();
+        }
     }
 };
 ```
 
-I am a programming enthusiast focused on understanding how things work — not just making them work.
+- Currently focused on **C++ Programming**
+- Learning programming through logic and practice
+- Interested in software engineering and technology
+- Turning ideas into functional projects
 
-- Focused on **C++** and programming fundamentals.
-- Interested in software development and problem-solving.
-- Building projects to improve practical skills.
-- Always learning something new.
+## `02` — TECH STACK
 
----
+<div align="center">
 
-## `02` — TECHNOLOGY STACK
+<img src="https://skillicons.dev/icons?i=cpp,python,cs,html,css,js,vscode,git,github,windows&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode&theme=dark" />
-</p>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-PRIMARY-111111?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/PYTHON-LEARNING-111111?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_CODE-EDITOR-111111?style=flat-square&logo=visualstudiocode&logoColor=white" />
-</p>
+## `03` — GITHUB STATISTICS
 
----
+<div align="center">
 
-## `03` — SELECTED PROJECTS
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=000000&title_color=FACC15&icon_color=FACC15&text_color=FFFFFF&ring_color=FACC15" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=000000&title_color=FACC15&text_color=FFFFFF" />
 
-### BANKING SYSTEM
+<img width="95%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=000000&ring=FACC15&fire=FACC15&currStreakLabel=FACC15" />
 
-A console-based banking application written in C++.
+</div>
 
-- Account creation
-- Account information
-- Deposit and withdrawal
-- Balance management
-- Money transfers
-- User list
+## `04` — CURRENT FOCUS
 
-**TECH:** `C++`
+```text
+[████████████░░░░░░░░] C++ DEVELOPMENT
+[████████░░░░░░░░░░░░] PROBLEM SOLVING
+[██████░░░░░░░░░░░░░░] SOFTWARE ENGINEERING
+```
 
-</td>
-<td width="50%" valign="top">
+## `05` — MY PHILOSOPHY
 
-### ST_BOT
+<div align="center">
 
-A Telegram bot project focused on programming-related features and interaction.
+### "NO EXCUSES. ONLY PROGRESS."
 
-- Telegram bot development
-- Command handling
-- Project experimentation
+**Life is like a function: input, process, output.**
 
-**TECH:** `C++`
+<sub>— SISITAR_ST</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FACC15&height=100&section=footer"/>
 
-### XX.O.N
-
-A desktop interface project exploring application development.
-
-- Windows Forms
-- Dark interface concept
-- UI experimentation
-
-**TECH:** `C#`
-
-</td>
-<td width="50%" valign="top">
-
-### NEXT PROJECT
-
-More ideas are being developed.
-
-**STATUS:** `IN PROGRESS`
-
-</td>
-</tr>
-</table>
-
----
-
-## `04` — GITHUB STATISTICS
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SisitarSt&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SisitarSt&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=999999" />
-</p>
-
-<p align="center">
-  <img width="85%" src="https://streak-stats.demolab.com?user=SisitarSt&theme=black-ice&hide_border=true&background=000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF" />
-</p>
-
----
-
-## `05` — ACTIVITY
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SisitarSt&bg_color=000000&color=999999&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</p>
-
----
-
-## `06` — PHILOSOPHY
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=FFFFFF&section=header" width="80%" />
-</p>
-
-<h3 align="center">"Life is like a function."</h3>
-
-<p align="center">
-  <code>INPUT → PROCESS → OUTPUT</code>
-</p>
-
-<p align="center">
-  <b>NO EXCUSES. ONLY PROGRESS.</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=FFFFFF&section=footer" width="80%" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SisitarSt&style=flat-square&color=111111&label=PROFILE+VIEWS" />
-</p>
-
-<p align="center">
-  <sub>DESIGNED BY SISITAR_ST · BUILT WITH LOGIC</sub>
-</p>
+</div>
