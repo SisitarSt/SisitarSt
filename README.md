@@ -4,13 +4,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,50:171717,100:FACC15&text=SISITAR_ST&fontColor=FACC15&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=FACC15&strokeWidth=1" width="100%"/>
 
-### `C++ DEVELOPER` • `PROBLEM SOLVER` • `TECH ENTHUSIAST`
+### `DEVELOPER` • `PROBLEM SOLVER` • `TECH ENTHUSIAST`
 
 **Building logic. Creating solutions. Improving every day.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FACC15)](https://github.com/)
-[![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=FACC15)](https://isocpp.org/)
-[![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FACC15)](https://code.visualstudio.com/)
 
 </div>
 
@@ -22,7 +18,6 @@
 class Developer {
 public:
     string name = "SISITAR_ST";
-    string role = "C++ Developer";
     string mindset = "Logic over memorization";
     string focus = "Software Development";
 
@@ -36,20 +31,12 @@ public:
 };
 ```
 
-- Currently focused on **C++ Programming**
-- Learning programming through logic and practice
-- Interested in software engineering and technology
+- Focused on programming and software development
+- Learning through logic and practice
+- Interested in technology and problem solving
 - Turning ideas into functional projects
 
-## `02` — TECH STACK
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,python,cs,html,css,js,vscode,git,github,windows&theme=dark" />
-
-</div>
-
-## `03` — GITHUB STATISTICS
+## `02` — GITHUB STATISTICS
 
 <div align="center">
 
@@ -61,15 +48,15 @@ public:
 
 </div>
 
-## `04` — CURRENT FOCUS
+## `03` — CURRENT FOCUS
 
 ```text
-[████████████░░░░░░░░] C++ DEVELOPMENT
+[████████████░░░░░░░░] DEVELOPMENT
 [████████░░░░░░░░░░░░] PROBLEM SOLVING
 [██████░░░░░░░░░░░░░░] SOFTWARE ENGINEERING
 ```
 
-## `05` — MY PHILOSOPHY
+## `04` — MY PHILOSOPHY
 
 <div align="center">
 
