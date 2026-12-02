@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=360&color=0:030303,25:101010,50:29200B,75:8C6900,100:F5C518&text=%D8%A8%D9%8F%D8%B1%D9%87%D8%A7%D9%86&fontSize=100&fontColor=F5C518&fontAlignY=43&desc=SISITAR_ST%20%20%E2%80%A2%20%20LOGIC%20%2F%20CODE%20%2F%20CREATE&descSize=17&descColor=FFFFFF&descAlignY=62&animation=twinkling&stroke=F5C518&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,25:101010,55:29200B,100:D6A900&height=300&section=header&text=%D8%A7%D8%B5%D9%84%20%D8%A8%D8%B1%D9%87%D8%A7%D9%86&fontSize=76&fontColor=F5C518&fontAlignY=42&animation=twinkling&desc=SISITAR_ST%20%2F%2F%20THE%20MIND%20BEHIND%20THE%20CODE&descSize=17&descColor=FFFFFF&descAlignY=62"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2300&pause=800&color=F5C518&center=true&vCenter=true&width=700&lines=THINK+BEYOND+LIMITS;CREATE+WITHOUT+BOUNDARIES;LOGIC+IS+MY+LANGUAGE;DREAM.+DESIGN.+DEVELOP."/>
 
@@ -12,11 +12,9 @@
 
 ✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
 
-### ◈ درباره من | ABOUT ME
+### ◈ ABOUT ME
 
-**بُرهان — BORHAN**
-
-<sub>FOUNDER OF SISITAR_ST</sub>
+**اصل برهان | SISITAR_ST**
 
 I believe in logic, creativity and continuous learning.
 
@@ -26,18 +24,18 @@ Turning ideas into reality, one line at a time.
 
 ```cpp
 // IN THE NAME OF GOD
-// BY BORHAN / SISITAR_ST
+// BY اصل برهان / SISITAR_ST
 
 #include <iostream>
 #include <string>
 using namespace std;
 
-// Original philosophy by Borhan:
+// Original philosophy by Asl Borhan:
 // "Life is like a function: Input, Process, Output."
 
 class Developer {
 public:
-    string name = "BORHAN";
+    string persianName = "اصل برهان";
     string brand = "SISITAR_ST";
     string mindset = "LOGIC";
     string ambition = "INFINITE";
@@ -58,17 +56,17 @@ public:
 
 <sub>DISCIPLINE · LOGIC · CREATIVITY · AMBITION</sub>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Sisitar-ST&style=flat-square&color=F5C518&label=PROFILE+VISITORS"/>
 
 <br/><br/>
 
-**بُرهان | SISITAR_ST**
+**اصل برهان**
 
 <sub>BUILT WITH LOGIC · DRIVEN BY AMBITION</sub>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,35:171717,70:725600,100:F5C518&height=170&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,40:171717,100:F5C518&height=150&section=footer"/>
 
