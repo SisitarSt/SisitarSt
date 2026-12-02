@@ -1,132 +1,168 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:101010,100:303030&height=240&section=header&text=SISITAR_ST&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%2F%20PROGRAMMER&descSize=15&descColor=AAAAAA&descAlignY=60)
+![SISITAR_ST Header](https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,50:111111,100:292929&text=SISITAR_ST&fontColor=FFFFFF&fontSize=65&fontAlignY=45&stroke=FFFFFF&strokeWidth=1&desc=LOGIC%20%2F%20CODE%20%2F%20CREATION&descSize=15&descAlignY=65&animation=fadeIn)
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=AAAAAA&center=true&vCenter=true&width=600&lines=THINK+IN+LOGIC.;BUILD+WITH+PRECISION.;TURN+IDEAS+INTO+CODE." alt="Typing SVG" />
+</p>
 
-![Typing](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=IN+THE+NAME+OF+GOD;WELCOME+TO+MY+DIGITAL+SPACE;THINK+DEEPER.+BUILD+BETTER.;LOGIC+IS+THE+ART+OF+PROGRAMMING.)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=SisitarSt&style=flat-square&color=222222&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/SisitarSt?style=flat-square&color=222222&label=FOLLOWERS)
-![GitHub Stars](https://img.shields.io/github/stars/SisitarSt?style=flat-square&color=222222&label=STARS)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/IDENTITY-SISITAR__ST-black?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/FOCUS-PROGRAMMING-black?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/MINDSET-LOGIC-black?style=for-the-badge&logo=codeforces&logoColor=white" />
+</p>
 
 ---
 
-# 01. ABOUT ME
+## `01` — ABOUT
 
-### A MINDSET BUILT AROUND LOGIC.
+```cpp
+// IN THE NAME OF GOD
+// BY SISITAR_ST
 
-I'm **SISITAR_ST**, a programmer passionate about software development, logical thinking and technology.
+class Developer {
+public:
+    string name = "SISITAR_ST";
+    string mindset = "Logic over memorization";
+    string primary_language = "C++";
+    string goal = "Become a professional programmer";
 
-I believe programming is more than writing code. It's about understanding problems, designing solutions and creating something meaningful.
+    void introduce() {
+        cout << "Learning. Building. Improving.";
+    }
+};
+```
 
-| FIELD | INFORMATION |
-|:---|:---|
-| Name | SISITAR_ST |
-| Main Language | C++ |
-| Focus | Software Development |
-| Environment | Windows / VS Code |
-| Interests | Programming, Logic, Technology |
-| Current Goal | Becoming a Professional Developer |
+I am a programming enthusiast focused on understanding how things work — not just making them work.
 
----
-
-# 02. TECHNOLOGY & TOOLS
-
-### THE TOOLS BEHIND THE CODE.
-
-![C++](https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FFFFFF)
-
-![Visual Studio Code](https://img.shields.io/badge/VS%20Code-111111?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFFFFF)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=FFFFFF)
-
-**PRIMARY FOCUS:** C++ DEVELOPMENT
+- Focused on **C++** and programming fundamentals.
+- Interested in software development and problem-solving.
+- Building projects to improve practical skills.
+- Always learning something new.
 
 ---
 
-# 03. FEATURED PROJECTS
+## `02` — TECHNOLOGY STACK
 
-### SELECTED WORKS / PERSONAL DEVELOPMENT
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode&theme=dark" />
+</p>
 
-| PROJECT | DESCRIPTION | LANGUAGE |
-|:---|:---|:---:|
-| Banking System | Account management, deposits, withdrawals and transfers | C++ |
-| ST_BOT | Telegram bot development | C++ |
-| XX.O.N | Desktop software interface | C# |
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-PRIMARY-111111?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-LEARNING-111111?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_CODE-EDITOR-111111?style=flat-square&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+## `03` — SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### BANKING SYSTEM
 
-`01 / SOFTWARE DEVELOPMENT`
+A console-based banking application written in C++.
 
-A console-based banking application featuring:
-
-- Account registration
+- Account creation
 - Account information
 - Deposit and withdrawal
+- Balance management
 - Money transfers
-- Account balance management
-- User management
+- User list
+
+**TECH:** `C++`
+
+</td>
+<td width="50%" valign="top">
 
 ### ST_BOT
 
-`02 / AUTOMATION`
+A Telegram bot project focused on programming-related features and interaction.
 
-A Telegram bot project focused on programming and bot development.
+- Telegram bot development
+- Command handling
+- Project experimentation
+
+**TECH:** `C++`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### XX.O.N
 
-`03 / DESKTOP DEVELOPMENT`
+A desktop interface project exploring application development.
 
-A dark-themed desktop software project with a custom interface.
+- Windows Forms
+- Dark interface concept
+- UI experimentation
 
----
+**TECH:** `C#`
 
-# 04. GITHUB ANALYTICS
+</td>
+<td width="50%" valign="top">
 
-### PERFORMANCE / ACTIVITY / CONTRIBUTIONS
+### NEXT PROJECT
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SisitarSt&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=BDBDBD&icon_color=FFFFFF&rank_icon=github&include_all_commits=true)
+More ideas are being developed.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SisitarSt&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=BDBDBD)
+**STATUS:** `IN PROGRESS`
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SisitarSt&theme=dark&hide_border=true&background=0D0D0D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777)
-
----
-
-# 05. CONTRIBUTION GRAPH
-
-### EVERY CONTRIBUTION COUNTS.
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SisitarSt&bg_color=0D0D0D&color=FFFFFF&line=777777&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY)
+</td>
+</tr>
+</table>
 
 ---
 
-# 06. DEVELOPER PHILOSOPHY
+## `04` — GITHUB STATISTICS
 
-### LIFE IS LIKE A FUNCTION.
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SisitarSt&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SisitarSt&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=999999" />
+</p>
 
-```cpp
-Input → Process → Output
-```
-
-> Great things are built one line of code at a time.
-
-**NO EXCUSES. ONLY PROGRESS.**
+<p align="center">
+  <img width="85%" src="https://streak-stats.demolab.com?user=SisitarSt&theme=black-ice&hide_border=true&background=000000&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF" />
+</p>
 
 ---
 
-<div align="center">
+## `05` — ACTIVITY
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:303030,100:000000&height=140&section=footer&text=BUILT%20WITH%20LOGIC&fontSize=25&fontColor=FFFFFF&fontAlignY=65)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SisitarSt&bg_color=000000&color=999999&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</p>
 
-**SISITAR_ST**
+---
 
-`IN THE NAME OF GOD`
+## `06` — PHILOSOPHY
 
-© 2026 — ALL RIGHTS RESERVED
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=FFFFFF&section=header" width="80%" />
+</p>
 
-</div>
+<h3 align="center">"Life is like a function."</h3>
+
+<p align="center">
+  <code>INPUT → PROCESS → OUTPUT</code>
+</p>
+
+<p align="center">
+  <b>NO EXCUSES. ONLY PROGRESS.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=FFFFFF&section=footer" width="80%" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SisitarSt&style=flat-square&color=111111&label=PROFILE+VIEWS" />
+</p>
+
+<p align="center">
+  <sub>DESIGNED BY SISITAR_ST · BUILT WITH LOGIC</sub>
+</p>
