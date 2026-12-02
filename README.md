@@ -1,47 +1,45 @@
-```html
 <div align="center">
 
-<!-- GOLDEN SMOKE HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,25:101010,55:29200B,100:D6A900&height=300&section=header&text=%D8%A7%D8%B5%D9%84%20%D8%A8%D8%B1%D9%87%D8%A7%D9%86&fontSize=76&fontColor=F5C518&fontAlignY=42&animation=twinkling&desc=SISITAR_ST%20%2F%2F%20THE%20MIND%20BEHIND%20THE%20CODE&descSize=17&descColor=FFFFFF&descAlignY=62"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,40:17100A,75:6D4B0B,100:D6A900&height=280&section=header&text=%D8%A7%D8%B5%D9%84%20%D8%A8%D8%B1%D9%87%D8%A7%D9%86&fontSize=76&fontColor=F5C518&fontAlignY=42&animation=fadeIn&desc=SISITAR_ST%20%2F%2F%20THE%20MIND%20BEHIND%20THE%20CODE&descSize=17&descColor=FFFFFF&descAlignY=64"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=D6A900&center=true&vCenter=true&width=700&lines=THINK+BEYOND+LIMITS;CREATE+WITHOUT+BOUNDARIES;LOGIC+IS+MY+LANGUAGE;DREAM.+DESIGN.+DEVELOP."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2300&pause=800&color=F5C518&center=true&vCenter=true&width=700&lines=THINK+BEYOND+LIMITS;CREATE+WITHOUT+BOUNDARIES;LOGIC+IS+MY+LANGUAGE;DREAM.+DESIGN.+DEVELOP."/>
 
 <br/>
 
-<sub>✦ IN THE NAME OF GOD ✦</sub>
-
-<br/><br/>
-
-# اصل برهان
-
-**SISITAR_ST**
+**IN THE NAME OF GOD**
 
 *Independent Mind · Endless Possibilities*
 
+✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
+
+### ◈ ABOUT ME
+
+**اصل برهان | SISITAR_ST**
+
+I believe in logic, creativity and continuous learning.
+
+Turning ideas into reality, one line at a time.
+
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2200&pause=700&color=F5C518&center=true&vCenter=true&width=650&lines=PASSIONATE+ABOUT+PROGRAMMING;DRIVEN+BY+LOGIC;INSPIRED+BY+CREATIVITY;ALWAYS+BUILDING."/>
-
-<br/>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### ◈ MY PHILOSOPHY
 
 ```cpp
 // IN THE NAME OF GOD
-// BY SISITAR_ST
+// BY اصل برهان / SISITAR_ST
 
 #include <iostream>
+#include <string>
 using namespace std;
+
+// Original philosophy by SISITAR_ST:
+// "Life is like a function: Input, Process, Output."
 
 class Developer {
 public:
-    string name = "اصل برهان";
+    string persianName = "اصل برهان";
     string brand = "SISITAR_ST";
+    string mindset = "LOGIC";
+    string ambition = "INFINITE";
+    string mission = "CREATE";
 
     void philosophy() {
         cout << "Life is like a function:";
@@ -50,31 +48,30 @@ public:
 };
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2300&pause=800&color=D6A900&center=true&vCenter=true&width=700&lines=INPUT+%E2%86%92+PROCESS+%E2%86%92+OUTPUT;EVERY+LINE+HAS+A+PURPOSE;THINK+DEEPER.+BUILD+BETTER."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=900&color=F5C518&center=true&vCenter=true&width=700&lines=LIFE+IS+LIKE+A+FUNCTION;INPUT.+PROCESS.+OUTPUT.;SAID+BY+SISITAR_ST;EVERY+LINE+HAS+A+PURPOSE;THINK+DEEPER.+BUILD+BETTER."/>
 
 <br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
 
-### ◈ THE MINDSET
+**NO EXCUSES. ONLY PROGRESS.**
 
-**DISCIPLINE · LOGIC · CREATIVITY · AMBITION**
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2000&pause=700&color=F5C518&center=true&vCenter=true&width=600&lines=NO+EXCUSES.;ONLY+PROGRESS.;NEVER+STOP+CREATING."/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Sisitar-ST&style=for-the-badge&color=D6A900&label=PROFILE+VISITORS"/>
+<sub>DISCIPLINE · LOGIC · CREATIVITY · AMBITION</sub>
 
 <br/><br/>
 
-**SISITAR_ST**
+<img src="https://komarev.com/ghpvc/?username=Sisitar-ST&style=flat-square&color=F5C518&label=PROFILE+VISITORS"/>
+
+<br/><br/>
+
+**اصل برهان**
 
 <sub>BUILT WITH LOGIC · DRIVEN BY AMBITION</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,40:17100A,100:D6A900&height=150&section=footer"/>
-
 </div>
-```
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,40:171717,100:F5C518&height=150&section=footer"/>
+
+
+
+hamechisho moteharek kon
