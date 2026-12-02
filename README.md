@@ -1,14 +1,16 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:000000,50:171717,100:F5C518&text=SISITAR_ST&fontColor=F5C518&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=F5C518&strokeWidth=1" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,20:101010,70:27200B,100:F5C518&height=260&section=header&text=SISITAR_ST&fontSize=72&fontColor=F5C518&fontAlignY=42&animation=twinkling&desc=THE%20ART%20OF%20LOGIC&descSize=17&descAlignY=62&descColor=FFFFFF" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1000&color=F5C518&center=true&vCenter=true&width=600&lines=INDEPENDENT+MIND.;LOGIC+IS+MY+LANGUAGE.;CODE.+BUILD.+REPEAT.;LIFE+IS+LIKE+A+FUNCTION." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=800&color=F5C518&center=true&vCenter=true&width=650&lines=THINK+BEYOND+LIMITS;DESIGN+YOUR+OWN+FUTURE;CODE+IS+MY+CREATIVE+POWER;WELCOME+TO+MY+WORLD" />
 
-<br/>
+<br>
+
+`01 — IDENTITY`　 `02 — DEVELOPMENT`　 `03 — VISION`
+
+<br>
 
 **IN THE NAME OF GOD**
-
-*Think logically. Build independently.*
 
 </div>
 
@@ -16,53 +18,60 @@
 
 <div align="center">
 
-### ⚡ ABOUT ME
+<img src="https://img.shields.io/badge/◈_SISITAR_ST-000000?style=for-the-badge&logo=github&logoColor=F5C518">
+<img src="https://img.shields.io/badge/MINDSET-LOGIC-F5C518?style=for-the-badge&labelColor=000000">
+<img src="https://img.shields.io/badge/STATUS-BUILDING-000000?style=for-the-badge&labelColor=000000">
 
 </div>
+
+## `//  ABOUT THE DEVELOPER`
+
+> I don't just write code. I build ideas, understand systems, and turn logic into reality.
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int main() {
-    string developer = "SISITAR_ST";
-    string mindset = "LOGIC OVER MEMORIZATION";
-    string goal = "MASTER PROGRAMMING";
+class SISITAR_ST {
+public:
+    string mindset = "LOGIC";
+    string language = "C++";
+    string ambition = "INFINITE";
 
-    cout << "Never stop learning.";
-
-    return 0;
-}
+    void create() {
+        cout << "Ideas become reality.";
+    }
+};
 ```
+
+---
 
 <div align="center">
 
-### ⬡ TECHNOLOGIES
+## `//  TECH STACK`
 
-<img src="https://skillicons.dev/icons?i=cpp,python,cs,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,cs,git,github,vscode,visualstudio&theme=dark">
 
-<br/><br/>
+<br>
 
-### ⬡ GITHUB STATISTICS
+## `//  MY PHILOSOPHY`
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sisitar-ST&show_icons=true&hide_border=true&bg_color=000000&title_color=F5C518&icon_color=F5C518&text_color=FFFFFF" width="95%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1500&color=F5C518&center=true&vCenter=true&width=550&lines=LIFE+IS+LIKE+A+FUNCTION.;INPUT.+PROCESS.+OUTPUT." />
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sisitar-ST&hide_border=true&background=000000&ring=F5C518&fire=F5C518&currStreakLabel=F5C518&sideLabels=F5C518&dates=AAAAAA" width="95%" />
-
-<br/><br/>
-
-### ⬡ CONTRIBUTION GRAPH
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sisitar-ST&bg_color=000000&color=F5C518&line=F5C518&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-<br/>
+<br>
 
 **NO EXCUSES. ONLY PROGRESS.**
 
-<sub>© SISITAR_ST · ALL RIGHTS RESERVED</sub>
+<br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:F5C518&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F5C518&height=2&section=footer" width="70%">
+
+<sub>CRAFTED WITH LOGIC · POWERED BY AMBITION</sub>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Sisitar-ST&style=flat-square&color=F5C518&label=PROFILE+VISITORS">
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100:F5C518&height=130&section=footer" width="100%">
